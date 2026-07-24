@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Site</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+        background-color: #f7f8fb;
+        color: #111827;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        min-height: 100vh;
+        line-height: 1.6;
+      }
+
+      .page {
+        display: grid;
+        place-items: center;
+        min-height: 100vh;
+        padding: 2rem;
+      }
+
+      .panel {
+        max-width: 52rem;
+        width: 100%;
+        padding: 2.5rem;
+        border-radius: 1.25rem;
+        background: linear-gradient(180deg, rgba(255,255,255,0.96), rgba(250,250,252,0.96));
+        box-shadow: 0 24px 80px rgba(15, 23, 42, 0.08);
+        border: 1px solid rgba(15, 23, 42, 0.06);
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 2rem;
+      }
+
+      .brand {
+        font-weight: 700;
+        font-size: 1.25rem;
+        letter-spacing: -0.02em;
+      }
+
+      .tagline {
+        color: #4b5563;
+      }
+
+      h1 {
+        margin: 0 0 1rem;
+        font-size: clamp(2.5rem, 4vw, 4rem);
+        line-height: 1.05;
+      }
+
+      p {
+        margin: 0 0 1.25rem;
+      }
+
+      .highlight {
+        color: #2563eb;
+        font-weight: 600;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+        margin-top: 1.5rem;
+      }
+
+      .button {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        padding: 0.95rem 1.6rem;
+        border-radius: 999px;
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .button-primary {
+        background: #2563eb;
+        color: white;
+      }
+
+      .button-secondary {
+        border: 1px solid #d1d5db;
+        color: #111827;
+        background: white;
+      }
+
+      footer {
+        margin-top: 2rem;
+        color: #6b7280;
+        font-size: 0.95rem;
+      }
+
+      @media (max-width: 640px) {
+        .panel {
+          padding: 1.75rem;
+        }
+
+        header {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 0.75rem;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="panel">
+        <header>
+          <div class="brand">My Site</div>
+          <div class="tagline">Build. Learn. Share.</div>
+        </header>
+
+        <h1>Welcome to a fresh homepage.</h1>
+        <p>Start your journey with a polished landing page that is simple, responsive, and easy to update. This site is ready to grow with your ideas.</p>
+        <p>Use this page to introduce yourself, showcase projects, and guide visitors with clear calls to action.</p>
+
+        <div class="actions">
+          <a class="button button-primary" href="#about">Learn more</a>
+          <a class="button button-secondary" href="#contact">Get in touch</a>
+        </div>
+
+        <footer>
+          <p id="about"><strong>About this page:</strong> Built as the initial homepage for your project, using HTML and inline CSS for a clean starter experience.</p>
+        </footer>
+      </section>
+    </main>
+  </body>
+</html>
